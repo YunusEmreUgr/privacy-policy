@@ -1,0 +1,100 @@
+# ÜniBurda — Gizlilik Politikası
+
+**Son güncelleme: 9 Aralık 2025**
+
+Bu gizlilik politikası, "ÜniBurda" mobil uygulamasının (bundan sonra "uygulama", "biz", "ÜniBurda" olarak anılacaktır) kullanıcılarından topladığı bilgileri, bu bilgilerin nasıl kullanıldığını, saklandığını ve kullanıcıların haklarını açıklamak için hazırlanmıştır. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.
+
+---
+
+## 1. Uygulama hakkında kısa bilgi
+ÜniBurda, üniversite öğrencilerine yönelik kampanyalar, etkinlikler, öğrenciler arası ilanlar (satılık eşyalar, kiralık ev/oda, oda arkadaşlığı vb.) ve ilgili içeriklerin paylaşıldığı bir platformdur. Uygulama öncelikli hedef kitlesi üniversite öğrencileridir; ancak 13 yaş üstü diğer kullanıcılar da uygulamayı indirebilir.
+
+---
+
+## 2. Hangi verileri topluyoruz?
+
+### 2.1 Zorunlu olarak talep edilen bilgiler
+Uygulamayı kullanmak için kullanıcıdan kesin olarak talep ettiğimiz bilgiler:
+- **E-posta adresi** (kayıt/giriş için)  
+- **Şehir** (kullanıcının seçtiği şehir)  
+- **Üniversite** (kullanıcının bildirdiği üniversite)  
+- **Şifre** (hesap güvenliği için)  
+
+> Not: Bu bilgiler hesabın oluşturulması ve uygulama içi temel işlevlerin sağlanması için gereklidir.
+
+### 2.2 Opsiyonel/isteğe bağlı bilgiler
+Kullanıcılar istedikleri takdirde aşağıdaki bilgileri sağlayabilir:
+- Profil adı, bölüm, kısa biyografi  
+- İlan açıklamaları, fotoğraf ve ilanın kategorisine ilişkin diğer bilgiler  
+- Favoriler, ilan kaydetme ve uygulama içi tercih ayarları
+
+### 2.3 Otomatik olarak toplanan veriler
+Uygulama, hizmetin çalışması ve iyileştirilmesi amacıyla aşağıdaki teknik verileri otomatik olarak toplayabilir:
+- Cihaz türü ve anonim cihaz kimliği (ör. anonymous ID)  
+- Uygulama kullanım istatistikleri (hangi ilanlar/kampanyalar görüntülendiği gibi)  
+- Hata ve çökme raporları  
+- Push bildirimleri için FCM token'ı
+
+### 2.4 Medya ve dosyalar
+Kullanıcıların yüklediği ilan fotoğrafları ve afişler **Firebase Storage** üzerinde saklanır.
+
+---
+
+## 3. Verileri hangi amaçlarla kullanıyoruz?
+Topladığımız veriler şu amaçlarla kullanılabilir:
+- Hesap oluşturma, kimlik doğrulama ve oturum yönetimi  
+- Kullanıcı tercihleri ve şehir/üniversite bazlı içerik gösterimi  
+- İlanları, kampanyaları ve etkinlikleri yayınlama ve yönetme  
+- Kullanıcıya uygulama içi bildirim (push) göndermek  
+- Hizmetin güvenliğini sağlamak, hataları tespit etmek ve performansı iyileştirmek  
+- Kullanıcı taleplerine veya şikayetlerine yanıt vermek
+
+---
+
+## 4. Verilerin paylaşılması ve üçüncü taraflar
+- Kullanıcı verileri **ücret karşılığı** üçüncü taraflara satılmaz.  
+- Hizmet sunumu için bazı üçüncü taraf servis sağlayıcıları (ör. **Firebase — Firestore/Realtime Database, Firebase Storage, Firebase Cloud Messaging, Crashlytics**) kullanılmaktadır. Bu hizmetler kendi gizlilik politikalarına tabidir.  
+- Yasal zorunluluk, mahkeme veya resmi talepler söz konusu olduğunda ilgili bilgiler yetkili mercilerle paylaşılabilir.
+
+---
+
+## 5. Veri saklama ve güvenlik
+- Kişisel veriler, hizmetin gerektirdiği süre boyunca saklanır. Gerektiğinde veya kullanıcı talebiyle silme işlemleri yapılabilir (bknz. Kullanıcı hakları).  
+- Veri güvenliği için endüstri standartlarında sunucu ve uygulama güvenlik önlemleri uygulanmaktadır. Ancak internet üzerinden iletim her zaman mutlak güvenlik garanti etmez; kullanıcıların güçlü şifre kullanmaları önerilir.
+
+---
+
+## 6. Çocuklara ilişkin politika
+Uygulama 13 yaş ve üzeri kullanıcılar içindir. 13 yaş altı çocuklardan bilerek kişisel bilgi toplanmamaktadır. Eğer çocuğun kişisel bilgileri toplandığı tespit edilirse, bilgilerin silinmesi için iletişime geçilirse işlem yapılacaktır.
+
+---
+
+## 7. Kullanıcı hakları
+Kullanıcılar aşağıdaki haklara sahiptir:
+- Kişisel verilerine erişim talep etme  
+- Verilerinin düzeltilmesini isteme  
+- Verilerinin silinmesini talep etme  
+- Hesabını kapatma veya verilerinin taşınmasını isteme
+
+Bu hakları kullanmak için bizimle iletişime geçebilirsiniz (iletişim bilgileri aşağıda).
+
+---
+
+## 8. Çerezler ve benzeri teknolojiler
+Uygulamada web tabanlı bileşenler kullanılıyorsa çerez veya benzeri teknolojiler kullanılabilir; bunlar uygulama işlevselliğini ve istatistikleri geliştirmek amaçlıdır.
+
+---
+
+## 9. Gizlilik politikasındaki değişiklikler
+Bu politika zaman içinde güncellenebilir. Önemli değişiklikler uygulama içinde veya bu sayfada duyurulacaktır. Politikanın son güncelleme tarihini kontrol etmenizi öneririz.
+
+---
+
+## 10. İletişim
+Gizlilik politikası ile ilgili sorular, veri silme talepleri veya diğer istekler için bizimle iletişime geçin:
+
+**E-posta:** yns.emreuugr@gmail.com
+
+---
+
+**Geliştirici / Sorumlu:** ÜniBurda  
